@@ -8,7 +8,7 @@
 
 **Version 1.2.0**
 * owt now prompts the user on startup if root permission are not detected. This was put in place to prevent issues with tools that require root permissions. 
-* Major changes to functionality of how owt detects network interfaces. owt now supports use of any currently used interface (USB WiFi adapters are now supported).
+* Major changes to functionality on how owt detects network interfaces. owt now supports use of any currently used interface (USB WiFi adapters are now supported).
 * Minimal U.I. changes. [Permission Status] now added to script intro.
 * All changes concluded 285 lines of code were added and 239 lines of code were deleted.
 * **Release Date February 23th 2021**  
