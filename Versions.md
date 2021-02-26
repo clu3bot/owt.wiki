@@ -16,3 +16,7 @@
 **Version 1.2.1**
 * owt now prompts the user to update the script on startup. by pressing enter the script will automatically update. If owt is already up to date the script continues & when updates are applied the script exits and prompts the user to start the script again.
 * **Release Date February 23rd 2021**
+
+**Version 1.2.2**
+* bug fixes
+* fixed issue where script wouldn't start properly in monitor mode. fixed issue where script started in update loop due to lack of internet connectivity. 
