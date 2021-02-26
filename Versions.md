@@ -11,7 +11,8 @@
 * Major changes to functionality on how owt detects network interfaces. owt now supports use of any currently used interface (USB WiFi adapters are now supported).
 * Minimal U.I. changes. [Permission Status] now added to script intro.
 * All changes concluded 285 lines of code were added and 239 lines of code were deleted.
-* **Release Date February 23th 2021** 
+* **Release Date February 23rd 2021** 
  
 **Version 1.2.1**
 * owt now prompts the user to update the script on startup. by pressing enter the script will automatically update. If owt is already up to date the script continues & when updates are applied the script exits and prompts the user to start the script again.
+* **Release Date February 23rd 2021**
