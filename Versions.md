@@ -21,3 +21,7 @@
 * bug fixes
 * fixed issue where script wouldn't start properly in monitor mode. fixed issue where script started in update loop due to lack of internet connectivity. 
 * **Release Date February 26th 2021**
+
+**Version 1.2.3**
+* minimal U.I. changes. added ecmonm and ecmanm wrapper functions.
+* **Release Date February 26th 2021** 
