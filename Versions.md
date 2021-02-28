@@ -24,4 +24,9 @@
 
 **Version 1.2.3**
 * minimal U.I. changes. added ecmonm and ecmanm wrapper functions.
-* **Release Date February 26th 2021** 
+* **Release Date February 26th 2021**
+
+**Version 1.2.4**
+* fixed many syntax errors
+* added mode_vars function to define the mode and interface variable. this is used opposed to check_mode because check_mode is specifically for main menu.
+* **Release Date February 27th** 
