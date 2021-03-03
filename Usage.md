@@ -37,5 +37,8 @@
 
 * owt does not currently support the use within VM environments. This will be fixed in later updates but is not priority. 
 
+* owt requires root privileges so make sure you run it as super user.
+
+* owt requires internet in order to make updates. If dns can not be established then owt will skip updates and continue to the main menu.
 # Further Questions 
 For further questions you can submit a ticket on the issues page [here](https://github.com/clu3bot/owt/issues)  
