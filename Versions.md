@@ -48,3 +48,8 @@
 * **addition**
 * as per request updates to the script are now optional. When the script starts you will be asked to update. press Y will update and N will skip updates.
 * **Release Date March 3rd 2021**
+
+**Version 2.1.1**
+* **bug fix**
+* fixed issue where dependencies where trying to download even when already installed. 
+* **Release Date March 3rd 2021**
