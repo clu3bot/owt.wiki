@@ -43,3 +43,8 @@
 * added 2 more options for attacks on the wifi attacks menu.
 * added michael shutout exploit and authentication dos attacks to the tool.
 * **Release Date March 3rd 2021**
+
+**Version 2.0.0**
+* **addition**
+* as per request updates to the script are now optional. When the script starts you will be asked to update. press Y will update and N will skip updates.
+* **Release Date March 3rd 2021**
