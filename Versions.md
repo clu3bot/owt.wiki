@@ -29,4 +29,17 @@
 **Version 1.2.4**
 * fixed many syntax errors
 * added mode_vars function to define the mode and interface variable. this is used opposed to check_mode because check_mode is specifically for main menu.
-* **Release Date February 27th** 
+* **Release Date February 27th 2021**
+
+**Version 2.0.0**
+* **minimal U.I changes.** 
+* changed how it looks when switching to monitor and managed mode. 
+* added a animation when scanning for networks that runs as a background process.
+* **bug fixes**
+* fixed issue where if you had already scanned for networks then tried to use an attack that required a network to be selected it would send you back to the main menu. this is now fixed.
+* fixed issue where some versions of linux where not being detected.
+* fixed syntax errors.
+* **additions**
+* added 2 more options for attacks on the wifi attacks menu.
+* added michael shutout exploit and authentication dos attacks to the tool.
+* **Release Date March 3rd 2021**
