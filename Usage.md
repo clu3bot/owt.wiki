@@ -37,4 +37,4 @@
 * owt does not currently support the use within VM environments. This will be fixed in later updates but is not priority. 
 
 # Further Questions 
-For further questions you can submit a ticket on the issues page [here]()  
+For further questions you can submit a ticket on the issues page [here](https://github.com/clu3bot/owt/issues)  
