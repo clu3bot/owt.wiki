@@ -15,3 +15,19 @@
 ![image2](https://github.com/clu3bot/owt/blob/main/img/imagemain.png)
 
 > Selecting Scan networks will scan for networks that you can select for your attack. This is require for all attacks besides Deauther and Beacon Flood.
+
+![image3](https://github.com/clu3bot/owt/blob/main/img/image7.png)
+
+> After Scanning you will be given the scan results. This is where the user can select what network they want to use for attacking. After selecting a network you will be brought back the main menu.
+
+![image4](https://github.com/clu3bot/owt/blob/main/img/image9.png)
+
+> Once the user has selected a network now its time to go to the Wifi Attacks menu. This is option 5 on the main menu. In the attacks menu there are 6 attack modes to choose from. All attacks require a network to be selected besides Deauther Attack and Beacon Flood attack.
+
+![image5](https://github.com/clu3bot/owt/blob/main/img/image8.png)
+
+> If a network is not selected and you try to use a attack mode that requires it you will be redirected to Scan Networks.
+
+![image5](https://github.com/clu3bot/owt/blob/main/img/image4.png)
+
+#Possible Issues you may have.
