@@ -30,4 +30,11 @@
 
 ![image5](https://github.com/clu3bot/owt/blob/main/img/image4.png)
 
-#Possible Issues you may have.
+# Possible Issues you may run into.
+
+* owt does not support all usb network adapters. If you run into this try using your computers internal wifi card or try another adapter. 
+
+* owt does not currently support the use within VM environments. This will be fixed in later updates but is not priority. 
+
+# Further Questions 
+For further questions you can submit a ticket on the issues page [here]()  
