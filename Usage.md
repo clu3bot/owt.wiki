@@ -15,7 +15,7 @@
 
 ![image2](https://github.com/clu3bot/owt/blob/main/img/imagemain.png)
 
-> Selecting Scan networks will scan for networks that you can select for your attack. This is require for all attacks besides Deauther and Beacon Flood.
+> Selecting Scan networks will scan for networks that you can select for your attack. This is required for all attacks besides Deauther and Beacon Flood.
 
 ![image3](https://github.com/clu3bot/owt/blob/main/img/image7.png)
 
