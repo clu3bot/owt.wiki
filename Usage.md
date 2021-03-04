@@ -40,5 +40,7 @@
 * owt requires root privileges so make sure you run it as super user.
 
 * owt requires internet in order to make updates. If dns can not be established then owt will skip updates and continue to the main menu.
+
+* make sure you allow updates in order for bug fixes to take place.
 # Further Questions 
 For further questions you can submit a ticket on the issues page [here](https://github.com/clu3bot/owt/issues)  
