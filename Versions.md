@@ -1,5 +1,10 @@
+**Version 2.1.3**
+* **major bug fix**
+* fixed issue where check for dependencies was not working at all.
+**Release Date March 4th 2021**
+
 **Version 2.1.2**
-* **major U.I. changes**
+* **major U.I. change**
 * changed the layout of the U.I.
 * changed colors and unicode characters.
 * **bug fixes**
