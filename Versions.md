@@ -1,3 +1,8 @@
+**Version 2.1.4**
+* **bug fix**
+* added xterm to the list of necessary dependencies so that distributions of Linux that don't come with xterm won't have issues running the script.
+* **Release Date March 22nd 2021**
+
 **Version 2.1.3**
 * **major bug fix**
 * fixed issue where check for dependencies was not working at all.
