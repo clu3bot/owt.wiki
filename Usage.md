@@ -1,3 +1,5 @@
+**NOTE** These photos may be outdated but functionality will always be the same.
+
 > The first thing the user will see when starting owt is an update prompt that says check for script updates. Pressing enter will then check for updates of owt and automatically apply them. 
 
 ![image](https://github.com/clu3bot/owt/blob/main/img/image10.png)
