@@ -35,7 +35,7 @@
 
 # Possible Issues you may run into.
 
-* owt does not support all usb network adapters. If you run into this try using your computers internal wifi card or try another adapter. 
+* owt does not support all usb network adapters. If you run into this try using your computers internal wifi card or try another adapter. **Note** Make sure the wifi-card/adapter supports monitor mode.
 
 * owt does not currently support the use within VM environments. This will be fixed in later updates but is not priority. 
 
