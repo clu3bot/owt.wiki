@@ -34,15 +34,6 @@
 ![image5](https://github.com/clu3bot/owt/blob/main/img/image4.png)
 
 # Possible Issues you may run into.
-
-* owt does not support all usb network adapters. If you run into this try using your computers internal wifi card or try another adapter. **Note** Make sure the wifi-card/adapter supports monitor mode.
-
-* owt does not currently support the use within VM environments. This will be fixed in later updates but is not priority. 
-
-* owt requires root privileges so make sure you run it as super user.
-
-* owt requires internet in order to make updates. If dns can not be established then owt will skip updates and continue to the main menu.
-
-* make sure you allow updates in order for bug fixes to take place.
+If you run into a problem with owt for a detailed list of problems and solutions click here
 # Further Questions 
 For further questions you can submit a ticket on the issues page [here](https://github.com/clu3bot/owt/issues)  
