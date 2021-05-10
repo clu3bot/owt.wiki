@@ -25,7 +25,7 @@
 
 ![image4](https://github.com/clu3bot/owt/blob/main/img/image9.png)
 
-> Once the user has selected a network now its time to go to the Wifi Attacks menu. This is option 5 on the main menu. In the attacks menu there are 6 attack modes to choose from. All attacks require a network to be selected besides Deauther Attack and Beacon Flood attack.
+> Once the user has selected a network now its time to go to the WiFi Attacks menu. This is option 5 on the main menu. In the attacks menu there are 6 attack modes to choose from. All attacks require a network to be selected besides Deauther Attack and Beacon Flood attack.
 
 ![image5](https://github.com/clu3bot/owt/blob/main/img/image8.png)
 
@@ -34,6 +34,6 @@
 ![image5](https://github.com/clu3bot/owt/blob/main/img/image4.png)
 
 # Possible Issues you may run into.
-If you run into a problem with owt for a detailed list of problems and solutions click here
+If you run into a problem with owt for a detailed list of problems and solutions click [here](https://github.com/clu3bot/owt/wiki/Help)
 # Further Questions 
 For further questions you can submit a ticket on the issues page [here](https://github.com/clu3bot/owt/issues)  
