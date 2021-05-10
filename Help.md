@@ -1,4 +1,4 @@
-#Frequent Issues 
+# Frequent Issues 
 
 **WiFi Adapters/Cards**
 
