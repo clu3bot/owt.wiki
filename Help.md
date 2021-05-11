@@ -22,4 +22,4 @@
 * You do not need Internet Connectivity to preform wireless attacks. 
 
 **Earlier Versions**
-* Not all versions of owt are stable. There is currently 5 versions that are and they are listed under "tags" on the main page. Updating to the newest version of owt is often best as bug fixes will occur. 
+* Not all versions of owt are stable. There is currently 5 versions that are stable and they are listed under "tags" on the main page. Updating to the newest version of owt is often best as bug fixes will occur. 
