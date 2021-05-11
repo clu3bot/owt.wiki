@@ -4,7 +4,7 @@
 
 * owt does not support all USB network adapters. If you run into this try using your computers internal WiFi card or try another adapter. 
 * Make sure the WiFi-card/adapter you are using supports monitor mode. 
-* When owt is started up it will automatically detect the currently used wireless interface. There is currently no option to select a different wireless interface. This means you need to start owt while using the interface you want to use for preforming audits. 
+* When owt is started up it will automatically detect the currently used wireless interface. There is currently no option to select a different wireless interface. This means you need to start owt while using the interface you want to use for preforming attacks. 
 
 **Virtual Machine Environments**
 
