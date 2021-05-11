@@ -18,7 +18,7 @@
 
 **Internet Connectivity and DNS**
 
-* owt requires internet in order to make updates. If dns can not be established then owt will skip updates and continue to the main menu.
+* owt requires internet in order to make updates. If DNS can not be established then owt will skip updates and continue to the main menu.
 * You do not need Internet Connectivity to preform wireless attacks. 
 
 **Earlier Versions**
