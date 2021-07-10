@@ -6,6 +6,9 @@
 * Make sure the WiFi-card/adapter you are using supports monitor mode. 
 * When owt is started up it will automatically detect the currently used wireless interface. There is currently no option to select a different wireless interface. This means you need to start owt while using the interface you want to use for preforming attacks. 
 
+**Windows WSL*
+* owt may not run properly on windows sub system for linux
+
 **Virtual Machine Environments**
 
 * owt does not currently support the use within VM environments. This will be fixed in later updates but is not priority.
