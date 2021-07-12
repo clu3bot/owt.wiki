@@ -13,7 +13,7 @@
 ![image1](https://github.com/clu3bot/owt/blob/main/img/image2.png)
 
 
-> Next the script will bring you to the owt main menu where the user can pick from 6 options.
+> Next the script will bring you to the owt main menu where the user can pick from 8 options.
 
 ![image2](https://github.com/clu3bot/owt/blob/main/img/imagemain.png)
 
