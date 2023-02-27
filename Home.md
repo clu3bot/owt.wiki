@@ -1,3 +1,3 @@
 Welcome to the owt wiki!
 
-Offensive Wifi Toolkit or owt for short is a bash script written for beginners to preform basic attacks on wireless networks. This script uses aircrack-ng and mdk3 to preform the attacks and other functions. With a very clean U.I. this script is easy to use and is very functional. owt was written  by Brennan Mccown (clu3bot). This project was started on Feb. 8th 2021 and is currently still being updated prior to Feb. 8th. 
+Offensive Wifi Toolkit or owt for short is a bash script written for beginners to preform basic attacks on wireless networks. This script uses aircrack-ng and mdk3 to preform the attacks and other functions. With a very clean U.I. this script is easy to use and is very functional. owt was written  by Brennan Mccown (clu3bot). This project was started on Feb. 8th 2021 and is currently no longer being updated (Feb 26, 2023) END OF LIFE. 
